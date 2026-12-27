@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>📧 Spam Detector</h1>
+    <p style="font-size: 13px; opacity: 0.8;">AI-powered message analysis</p>
+
+    <textarea id="message" placeholder="Type your message here..."></textarea>
+
+    <div class="buttons">
+        <button onclick="checkSpam()">Check</button>
+        <button onclick="loadExample()">💬 Example</button>
+        <button onclick="toggleDark()">🌙</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div class="progress-container">
+        <div id="spamBar"></div>
+    </div>
+
+    <div id="probability"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
